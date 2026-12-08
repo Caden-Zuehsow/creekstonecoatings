@@ -1,14 +1,9 @@
-```css
 :root {
   --orange: #FD5E01;
   --charcoal: #000000;
   --black: #212222;
   --silver: #A7A9AC;
   --white: #FFFFFF;
-}
-
-* {
-  box-sizing: border-box;
 }
 
 body {
