@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services | Creekstone Coatings</title>
+<meta name="description" content="Explore professional epoxy and polyaspartic floor coating services from Creekstone Coatings in Northeast Indiana.">
+<link rel="icon" href="/favicon.ico">
+
+<style>
+:root {
+  --orange: #FD5E01;
+  --charcoal: #000000;
+  --black: #212222;
+  --silver: #A7A9AC;
+  --white: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--charcoal);
+  color: var(--white);
+}
+
+/* HEADER */
+header {
+  background: var(--black);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.25);
+}
+
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.logo-title img {
+  height: 50px;
+}
+
+.logo-title h2 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+nav a {
+  color: var(--silver);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.55rem 0.85rem;
+  border-radius: 20px;
+  transition: 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--white);
+  background: #383838;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 6rem 1rem;
+  background: var(--black);
+  border-radius: 0 0 35px 35px;
+  border-bottom: 4px solid var(--orange);
+}
+
+.hero h1 {
+  font-size: clamp(2.3rem, 5vw, 3.5rem);
+  margin: 0 0 1rem;
+  letter-spacing: -1px;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: auto;
+  color: var(--silver);
+  font-size: 1.2rem;
+  line-height: 1.7;
+}
+
+/* BUTTONS */
+.button {
+  display: inline-block;
+  margin: 1.5rem 0.5rem 0;
+  padding: 0.9rem 1.6rem;
+  background: var(--orange);
+  color: var(--white);
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+.button:hover {
+  background: #D45204;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* MAIN SECTIONS */
+.sections {
+  max-width: 1100px;
+  margin: auto;
+  padding: 2rem;
+}
+
+/* MISSION */
+.mission {
+  text-align: center;
+  padding: 3.5rem 1rem;
+}
+
+.mission h2 {
+  font-size: 2.3rem;
+  margin-bottom: 1rem;
+}
+
+.mission p {
+  max-width: 800px;
+  margin: auto;
+  color: var(--silver);
+  font-size: 1.2rem;
+  line-height: 1.7;
+}
+
+/* SECTION LABEL */
+.section-label {
+  display: inline-block;
+  color: var(--orange);
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 0.8rem;
+}
+
+/* CONTENT BLOCKS */
+.block {
+  background: #302B2C;
+  color: var(--white);
+  border: 1px solid #454041;
+  border-radius: 22px;
+  overflow: hidden;
+  margin-top: 2rem;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.25);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.block h2 {
+  background: var(--black);
+  border-bottom: 3px solid var(--orange);
+  margin: 0;
+  padding: 1.3rem 1.5rem;
+  font-size: 1.5rem;
+  border-radius: 0;
+}
+
+.block p,
+.block ul {
+  padding: 1rem 1.5rem;
+  margin: 0;
+  line-height: 1.7;
+  color: #E0E0E0;
+}
+
+.block ul {
+  padding-left: 3rem;
+}
+
+.block li {
+  padding: 0.2rem 0;
+}
+
+.block .button {
+  margin: 1rem 1.5rem 1.5rem;
+}
+
+/* PROJECTS / SERVICE GRID */
+.projects {
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.projects h2 {
+  font-size: 2.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.projects > p {
+  color: var(--silver);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.project {
+  background: #302B2C;
+  border: 1px solid #454041;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 9px 22px rgba(0,0,0,0.35);
+}
+
+.project img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #191718;
+}
+
+.project h3 {
+  padding: 0 1rem;
+  margin-top: 1.2rem;
+  font-size: 1.2rem;
+}
+
+.project p {
+  padding: 0 1rem 1.2rem;
+  margin: 0;
+  color: var(--silver);
+  line-height: 1.6;
+}
+
+/* ADDITIONAL FEATURE */
+.feature {
+  background: var(--black);
+  border: 1px solid #454041;
+  border-top: 4px solid var(--orange);
+  border-radius: 22px;
+  padding: 3rem 1.5rem;
+  margin-top: 2rem;
+  text-align: center;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.25);
+}
+
+.feature h2 {
+  font-size: 2rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.feature p {
+  max-width: 700px;
+  margin: auto;
+  color: var(--silver);
+  line-height: 1.7;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: var(--black);
+  color: var(--silver);
+  margin-top: 2rem;
+  border-top: 3px solid var(--orange);
+  border-radius: 25px 25px 0 0;
+}
+
+footer p {
+  line-height: 1.6;
+}
+
+footer a {
+  color: var(--silver);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+footer a:hover {
+  color: var(--orange);
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+  header {
+    justify-content: center;
+    text-align: center;
+    padding: 1.2rem;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 0.4rem;
+  }
+
+  nav a {
+    padding: 0.5rem 0.65rem;
+    font-size: 0.85rem;
+  }
+
+  .hero {
+    padding: 4.5rem 1rem;
+  }
+
+  .hero h1 {
+    font-size: 2.3rem;
+  }
+
+  .hero p {
+    font-size: 1.05rem;
+  }
+
+  .sections {
+    padding: 1rem;
+  }
+
+  .mission {
+    padding: 3rem 1rem;
+  }
+
+  .mission h2 {
+    font-size: 2rem;
+  }
+
+  .block {
+    border-radius: 18px;
+  }
+
+  .projects {
+    padding: 3rem 0;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature {
+    padding: 2.5rem 1rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="/" class="logo-title">
+    <img src="/creekstone-logo.png" alt="Creekstone Coatings">
+  </a>
+
+  <nav>
+    <a href="/">Home</a>
+    <a href="/services/" class="active">Services</a>
+    <a href="/projects/">Projects</a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <span class="section-label">What We Do</span>
+  <h1>Our Floor Coating Services</h1>
+  <p>
+    Professional floor coating solutions designed to improve,
+    protect and transform residential and commercial spaces
+    throughout Northeast Indiana.
+  </p>
+  <a href="/contact/" class="button">Request an Estimate</a>
+</section>
+
+<main class="sections">
+
+  <section class="mission">
+    <span class="section-label">Built for Your Space</span>
+    <h2>Flooring Solutions That Last</h2>
+    <p>
+      Every space has different needs. We offer durable floor coating
+      solutions designed to provide attractive finishes, dependable
+      protection and long-lasting performance.
+    </p>
+  </section>
+
+  <section class="block">
+    <h2>Garage Floor Coatings</h2>
+    <p>
+      Transform your garage with a professional floor coating that
+      improves the appearance of your space while providing a durable,
+      easy-to-maintain surface.
+    </p>
+    <ul>
+      <li>Durable surface protection</li>
+      <li>Decorative flake finishes</li>
+      <li>Improved resistance to everyday wear</li>
+      <li>Easier cleaning and maintenance</li>
+      <li>A clean, professional appearance</li>
+    </ul>
+    <a href="/contact/" class="button">Get a Garage Estimate →</a>
+  </section>
+
+  <section class="block">
+    <h2>Shop & Workshop Floor Coatings</h2>
+    <p>
+      Give your workshop or workspace a floor designed to handle
+      everyday activity. Our coating solutions help create a durable
+      and professional-looking working environment.
+    </p>
+    <ul>
+      <li>Solutions for workshops and hobby spaces</li>
+      <li>Durable finishes for regular use</li>
+      <li>Decorative coating options</li>
+      <li>Easy-to-clean surfaces</li>
+      <li>Customized solutions for your workspace</li>
+    </ul>
+    <a href="/contact/" class="button">Get a Shop Estimate →</a>
+  </section>
+
+  <section class="block">
+    <h2>Commercial Floor Coatings</h2>
+    <p>
+      Improve your commercial property with professional flooring
+      solutions designed around your business, facility and space.
+    </p>
+    <ul>
+      <li>Commercial buildings and facilities</li>
+      <li>Workspaces and service areas</li>
+      <li>Professional decorative finishes</li>
+      <li>Durable flooring systems</li>
+      <li>Solutions tailored to your property's needs</li>
+    </ul>
+    <a href="/contact/" class="button">Get a Commercial Estimate →</a>
+  </section>
+
+  <section class="projects">
+    <span class="section-label">Our Coating Systems</span>
+    <h2>Choose the Right Finish</h2>
+    <p>
+      Different coating systems offer different benefits.
+      We can help determine the right option for your project.
+    </p>
+
+    <div class="project-grid">
+
+      <div class="project">
+        <img src="/images/garage-project.jpg" alt="Epoxy floor coating">
+        <h3>Epoxy Coatings</h3>
+        <p>
+          Durable coating systems that provide a smooth,
+          attractive and protective floor finish.
+        </p>
+      </div>
+
+      <div class="project">
+        <img src="/images/shop-project.jpg" alt="Polyaspartic floor coating">
+        <h3>Polyaspartic Coatings</h3>
+        <p>
+          Advanced coating options known for durability,
+          UV stability and efficient installation.
+        </p>
+      </div>
+
+      <div class="project">
+        <img src="/images/commercial-project.jpg" alt="Decorative flake floor coating">
+        <h3>Decorative Flake Systems</h3>
+        <p>
+          Decorative finishes that add texture,
+          character and a professional appearance.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Our Installation Process</h2>
+    <p>
+      A quality floor coating starts with proper preparation
+      and attention to detail. Every project is approached
+      with the goal of delivering a clean, professional finish.
+    </p>
+    <ul>
+      <li><strong>1. Consultation:</strong> Discuss your space, goals and coating options.</li>
+      <li><strong>2. Surface Preparation:</strong> Prepare the existing concrete for coating.</li>
+      <li><strong>3. Coating Application:</strong> Apply the selected flooring system.</li>
+      <li><strong>4. Final Inspection:</strong> Review the finished project.</li>
+    </ul>
+  </section>
+
+  <section class="feature">
+    <span class="section-label">Ready to Get Started?</span>
+    <h2>Let's Find the Right Floor for You.</h2>
+    <p>
+      Whether you're looking to upgrade your garage, improve your
+      workshop or transform a commercial space, Creekstone Coatings
+      is ready to help you explore your options.
+    </p>
+    <a href="/contact/" class="button">Request Your Estimate</a>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Creekstone Coatings. All rights reserved.</p>
+  <p>Northeast Indiana</p>
+  <p>
+    <a href="/privacy/">Privacy Policy</a> |
+    <a href="/terms/">Terms of Service</a>
+  </p>
+</footer>
+
+</body>
+</html>
